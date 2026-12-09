@@ -20,6 +20,10 @@ export const ACQUISITION_RESOURCES = {
       "Informative",
       "Devotional",
       "Edgy",
+      "Media PG",
+      "ASMR",
+      "Horror",
+      "Female Creators",
     ],
     categoryColors: {
       Fiction: "#6E5BD6",
@@ -31,6 +35,10 @@ export const ACQUISITION_RESOURCES = {
       Informative: "#1E6FE0",
       Devotional: "#E0A23B",
       Edgy: "#B23BE0",
+      "Media PG": "#2BAE66",
+      ASMR: "#E08A3B",
+      Horror: "#7A2E2E",
+      "Female Creators": "#C2408A",
     },
   },
   influencers: {

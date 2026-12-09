@@ -13,8 +13,8 @@ import { fetchSheetCsv } from "./sheetSync";
 export const CATEGORY_SHEET_ID = "1is_Qmrkl04CQnPtWtsV7ZsswMB_8vz6KrYYPHQ0wcls";
 
 // Sheet tab name -> your app's category. Tabs not listed here (e.g.
-// "Horror", which doesn't exist in your category list, and "All",
-// which looks like a catch-all/duplicate tab) are skipped entirely.
+// "All", which looks like a catch-all/duplicate tab) are skipped
+// entirely.
 export const TAB_CATEGORY_MAP = {
   "Roasting & Reaction": "Roasting",
   "Podcast": "Podcast",
@@ -23,6 +23,7 @@ export const TAB_CATEGORY_MAP = {
   "News": "News",
   "Animation - Creators": "Animation",
   "Fictional": "Fiction",
+  "Horror": "Horror",
 };
 
 function gvizCsvUrl(tabName) {
